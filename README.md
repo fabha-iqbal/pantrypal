@@ -2,7 +2,7 @@
 
 **SDG 2: Zero Hunger | SDG 12: Responsible Consumption and Production**
 
-🔗 **Live app:** _add your Streamlit link here after deploying_
+🔗 **Live app:** https://pantrypal-kprljvtcjdrvtujqgcizk9.streamlit.app/
 
 ## Problem
 Households throw away a lot of edible food because it spoils before it is used, while food prices keep rising. Wasted food also means wasted money, water and energy.
